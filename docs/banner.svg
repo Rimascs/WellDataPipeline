@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<rect width="1200" height="300" rx="18" fill="#0B192B"/>
+<g fill="none" stroke="#5EEAD4" stroke-opacity=".25" stroke-width="2"><path d="M850 0V300 M930 0V300 M1010 0V300 M1090 0V300 M1170 0V300"/><path d="M810 60H1200 M810 120H1200 M810 180H1200 M810 240H1200"/></g>
+<g fill="none" stroke-width="4"><path stroke="#5EEAD4" d="M875 0L895 25 860 50 905 75 880 100 925 125 855 150 900 175 885 200 920 225 870 250 905 275 885 300"/><path stroke="#60A5FA" d="M995 0L1020 25 985 50 1040 75 1000 100 975 125 1030 150 1005 175 1045 200 990 225 1025 250 980 275 1010 300"/><path stroke="#FBBF24" d="M1115 0L1140 25 1100 50 1120 75 1155 100 1105 125 1135 150 1085 175 1120 200 1150 225 1110 250 1140 275 1115 300"/></g>
+<g font-family="Arial, sans-serif"><text x="55" y="60" font-size="21" letter-spacing="3" fill="#5EEAD4">DATA ENGINEERING  /  PYTHON</text><text x="55" y="127" font-size="49" font-weight="bold" fill="#F8FAFC">Generic Well Log</text><text x="55" y="184" font-size="49" font-weight="bold" fill="#F8FAFC">Preparation Pipeline</text><text x="58" y="242" font-size="23" fill="#B8CEDA">Synthetic data · Validation · Integration · Profiling</text></g>
+</svg>
